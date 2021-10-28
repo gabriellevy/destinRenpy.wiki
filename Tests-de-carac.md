@@ -44,47 +44,21 @@ Les niveaux ne sont pas forcément "régulier" de un point en un point. Par exem
 * 15 surhumain (Superman)
 * 16 dieu (Zeus, Thor)
 
-### Détailler ici un jour les règles du système : 
+### Échelle des difficultés de test
 
-class TestDeCarac:
-    """
-    Classe modélisant un unique test de carac que le joueur doit effectuer
+Difficulté va de 1 à 10 :
+* 1 : enfantin
+* 2 : tâche de base pour un amateur
+* 3 : tâche de base pour un travailleur/connaisseur de base
+* 4 : tâche de base pour un travailleur/connaisseur un mauvais jour
+* 5 : tâche pour un expérimenté
+* 6 : tâche pour un expert
+* 7 :
+* 8 : difficulté héroïque
+* 9 : difficulté surhumaine (= un humain normal ne peut pas réussir)
+* 10 : difficulté divine (= même batman ne peut pas réussir)
 
-    self.caracs_ : caracs du test. Par exemple le niveau en métier ou en traits.
-    Peut être une string ou un tableau de string
-
-    self.difficulte_ : difficulté du test
-
-    Difficulté va de 1 à 10 :
-    1 : enfantin
-    2 : tâche de base pour un amateur
-    3 : tâche de base pour un travailleur/connaisseur de base
-    4 : tâche de base pour un travailleur/connaisseur un mauvais jour
-    5 : tâche pour un expérimenté
-    6 : tâche pour un expert
-    7 :
-    8 : difficulté héroïque
-    9 : difficulté surhumaine
-    10 : difficulté divine
-    la valeur de carac va de -20 à 16
-    """
-
-
-### formule utilisée : 
-
-def CalculerPourcentageReussite(self, situation):
-        """
-        retourne le pourcentage de change que l'action réussisse étant donné  la valeur de la carac donnée chez le joueur
-        et la difficulté de la tâche à accomplir
-        """
-        valCarac = 0
-        if isinstance(self.caracs_, list):
-            for carac in self.caracs_:
-                val = situation.GetValCaracInt(carac)
-                valCarac = valCarac + val
-            valCarac = valCarac / len(carac)
-        else:
-            valCarac = situation.GetValCaracInt(self.caracs_)
+### taux de réussite actuels (en %) selon caracs et difficulté de test (au 29-10-2021)
 
         diff = [
         [ 80,  40,   0,   0,   0,   0,   0,  0,  0,  0], # -20 très handicapé
@@ -125,4 +99,3 @@ def CalculerPourcentageReussite(self, situation):
         [100, 100, 100, 100, 100, 100,  94, 75, 70, 45], #15 surhumain
         [100, 100, 100, 100, 100, 100, 100, 85, 80, 50] #16 dieu
         ]
-        return diff[valCarac+20][self.difficulte_-1]
