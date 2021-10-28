@@ -36,13 +36,13 @@ Les niveaux ne sont pas forcément "régulier" de un point en un point. Par exem
 * très avancé
 * très avancé
 * héros
-* 10 héros
+* 10 héros (batman, lucky luke)
 * héros
 * 12 héros
 * surhumain
 * surhumain
-* 15 surhumain
-* 16 dieu
+* 15 surhumain (Superman)
+* 16 dieu (Zeus, Thor)
 
 ### Détailler ici un jour les règles du système : 
 
