@@ -47,4 +47,6 @@
 
 ### Échelle de compétence dans les métiers
 
-la compétence de chaque métier (y compris les métiers non exercés par le personnage) sont sur le barèmme standard des [échelle de valeur de carac](Tests-de-carac#Échelle-de-valeur-des-caracs)
+La compétence de chaque métier (y compris les métiers non exercés par le personnage) sont sur le barème standard des [échelle de valeur de carac](Tests-de-carac#Échelle-de-valeur-des-caracs).
+
+À noter que dans le cas des métiers, à partir du moment où on ne maîtrise pas DU TOUT le métier on est à 0. Les valeurs inférieurs à 0 n'ont donc pas tellement de sens. En théorie même les tâches de difficulté moyennes (5/10) pour un métier doivent être extrêmement dures pour quelqu'un qui n'a aucune connaissance.
