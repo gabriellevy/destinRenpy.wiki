@@ -1,3 +1,7 @@
+### Liste des traits
+
+(ceux dans le jeu l e28-10-2021)
+
 assurance = Assurance()
         self.SetTrait(Assurance.NOM, assurance)
         richesse = Richesse()
@@ -64,3 +68,7 @@ assurance = Assurance()
         self.SetTrait(Serenite.NOM, serenite)
         celebrite = Celebrite()
         self.SetTrait(Celebrite.NOM, celebrite)
+
+### Échelle de niveau dans les traits
+
+Le niveau dans chaque trait est sur le barème standard des [échelle de valeur de carac](Tests-de-carac#Échelle-de-valeur-des-caracs)
