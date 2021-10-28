@@ -4,27 +4,29 @@ Certaines caracs sont binaire, on les possède ou pas, mais la plupart sont sur 
 
 Les humains sains et sans "pouvoirs" restent en théorie entre -10 et +10.
 
-# -20 très handicapé
-# -19 très handicapé
-        [ 82,  44,   0,   0,   0,   0,   0,  0,  0,  0], # très handicapé
-        [ 83,  46,   0,   0,   0,   0,   0,  0,  0,  0], # très handicapé
-        [ 84,  48,   0,   0,   0,   0,   0,  0,  0,  0], # très handicapé
-        [ 85,  50,   0,   0,   0,   0,   0,  0,  0,  0], # -15 handicapé
-        [ 86,  52,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
-        [ 87,  54,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
-        [ 88,  56,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
-        [ 89,  58,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
-        [ 90,  60,   5,   0,   0,   0,   0,  0,  0,  0], # -10 personne faible, diminuée
-        [ 91,  62,  10,   0,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
-        [ 91,  64,  20,  10,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
-        [ 92,  66,  30,  15,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
-        [ 92,  68,  40,  20,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
-        [ 93,  70,  45,  25,   0,   0,   0,  0,  0,  0], # -5 personne faible, diminuée
-        [ 93,  72,  50,  30,   5,   1,   0,  0,  0,  0], # personne normale
-        [ 94,  74,  55,  35,  10,   2,   0,  0,  0,  0], # personne normale
-        [ 94,  76,  60,  40,  20,   3,   0,  0,  0,  0], # personne normale
-        [ 95,  78,  65,  45,  30,   4,   0,  0,  0,  0], # personne normale
-        [ 95,  85,  70,  50,  40,   5,   0,  0,  0,  0], # 0 : le seuil entre 0 (ne connaît rien à rien) et 1 (initié) est volontairement assez tranché
+Les niveaux ne sont pas forcément "régulier" de un point en un point. Par exemple le niveau 0 signifie ne pas avoir la carac donc être TRES mauvais pour un test alors que 1 implique l'avoir même si c'est à un faible niveau donc la différence est très haute. 0 est une personne qui n'a jamais pratiqué de sa vie alors que le 1 a fait des études mais débute à peine. De la même manière 10 correspond à un humain absolument exceptionnel (Siegfried, batman, aragorn) mais 16 à un dieu (thor, superman). Donc la différence entre 10 et 16 est plus forte d'un certain point de vue qu'entre 1 et 10. L'échelle ne peut pas être régulière ou alors il faudrait que les compétences aillent au moins jusqu'à +200 pour prendre en compte les dieux qui peuvent soulever 200 tonnes.
+
+* -20 très handicapé
+* -19 très handicapé
+* très handicapé
+* très handicapé
+* très handicapé
+* -15 handicapé
+* handicapé
+* handicapé
+* handicapé
+* handicapé
+* -10 personne faible, diminuée
+* personne faible, diminuée
+* personne faible, diminuée
+* personne faible, diminuée
+* personne faible, diminuée
+* -5 personne faible, diminuée
+* personne normale
+* personne normale
+* personne normale
+* personne normale
+* 0 : le seuil entre 0 (ne connaît rien à rien) et 1 (initié) est volontairement assez tranché
         [100,  95,  90,  70,  55,  20,  10,  0,  0,  0], # débutant, connaît
         [100,  98,  92,  75,  60,  25,  16,  0,  0,  0], # débutant, connaît
         [100, 100,  95,  80,  65,  30,  22,  0,  0,  0], # débutant, connaît
