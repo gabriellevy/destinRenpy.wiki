@@ -1,3 +1,7 @@
+### Listes de métiers
+
+(= ceux ajoutés dans le jeu le 28-10-2021)
+
 mecanicien = Mecanicien()
         self.SetMetier(Mecanicien.NOM, mecanicien)
 
@@ -123,3 +127,7 @@ mecanicien = Mecanicien()
 
         marin = Marin()
         self.SetMetier(Marin.NOM, marin)
+
+### Échelle de compétence dans les métiers
+
+la compétence de chaque métier (y compris les métiers non exercés par le personnage) sont sur le barèmme standard des [échelle de valeur de carac](Tests-de-carac#Échelle-de-valeur-des-caracs)
