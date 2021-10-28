@@ -1,4 +1,48 @@
-Détailler ici un jour les règles du système : 
+### Échelle de valeur des caracs
+
+Certaines caracs sont binaire, on les possède ou pas, mais la plupart sont sur l'échelle suivante de -20 à +16.
+
+Les humains sains et sans "pouvoirs" restent en théorie entre -10 et +10.
+
+# -20 très handicapé
+# -19 très handicapé
+        [ 82,  44,   0,   0,   0,   0,   0,  0,  0,  0], # très handicapé
+        [ 83,  46,   0,   0,   0,   0,   0,  0,  0,  0], # très handicapé
+        [ 84,  48,   0,   0,   0,   0,   0,  0,  0,  0], # très handicapé
+        [ 85,  50,   0,   0,   0,   0,   0,  0,  0,  0], # -15 handicapé
+        [ 86,  52,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
+        [ 87,  54,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
+        [ 88,  56,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
+        [ 89,  58,   0,   0,   0,   0,   0,  0,  0,  0], # handicapé
+        [ 90,  60,   5,   0,   0,   0,   0,  0,  0,  0], # -10 personne faible, diminuée
+        [ 91,  62,  10,   0,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
+        [ 91,  64,  20,  10,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
+        [ 92,  66,  30,  15,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
+        [ 92,  68,  40,  20,   0,   0,   0,  0,  0,  0], # personne faible, diminuée
+        [ 93,  70,  45,  25,   0,   0,   0,  0,  0,  0], # -5 personne faible, diminuée
+        [ 93,  72,  50,  30,   5,   1,   0,  0,  0,  0], # personne normale
+        [ 94,  74,  55,  35,  10,   2,   0,  0,  0,  0], # personne normale
+        [ 94,  76,  60,  40,  20,   3,   0,  0,  0,  0], # personne normale
+        [ 95,  78,  65,  45,  30,   4,   0,  0,  0,  0], # personne normale
+        [ 95,  85,  70,  50,  40,   5,   0,  0,  0,  0], # 0 : le seuil entre 0 (ne connaît rien à rien) et 1 (initié) est volontairement assez tranché
+        [100,  95,  90,  70,  55,  20,  10,  0,  0,  0], # débutant, connaît
+        [100,  98,  92,  75,  60,  25,  16,  0,  0,  0], # débutant, connaît
+        [100, 100,  95,  80,  65,  30,  22,  0,  0,  0], # débutant, connaît
+        [100, 100,  97,  85,  70,  35,  28,  0,  0,  0], # débutant, connaît
+        [100, 100, 100,  90,  75,  40,  34,  5,  0,  0], # 5 très avancé
+        [100, 100, 100,  92,  80,  45,  40, 10,  0,  0], # très avancé
+        [100, 100, 100,  95,  85,  50,  46, 20,  0,  0], # très avancé
+        [100, 100, 100, 100,  90,  55,  52, 30,  0,  0], # très avancé
+        [100, 100, 100, 100,  95,  60,  58, 40, 10,  5], # héros
+        [100, 100, 100, 100, 100,  65,  64, 45, 20, 10], # 10 héros
+        [100, 100, 100, 100, 100,  75,  70, 50, 30, 15], # héros
+        [100, 100, 100, 100, 100,  85,  76, 55, 40, 20], # 12 héros
+        [100, 100, 100, 100, 100,  95,  82, 60, 50, 30], # surhumain
+        [100, 100, 100, 100, 100, 100,  88, 65, 60, 40], # surhumain
+        [100, 100, 100, 100, 100, 100,  94, 75, 70, 45], #15 surhumain
+        [100, 100, 100, 100, 100, 100, 100, 85, 80, 50] #16 dieu
+
+### Détailler ici un jour les règles du système : 
 
 class TestDeCarac:
     """
