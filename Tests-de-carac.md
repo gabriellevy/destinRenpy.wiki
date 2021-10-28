@@ -27,22 +27,22 @@ Les niveaux ne sont pas forcément "régulier" de un point en un point. Par exem
 * personne normale
 * personne normale
 * 0 : le seuil entre 0 (ne connaît rien à rien) et 1 (initié) est volontairement assez tranché
-        [100,  95,  90,  70,  55,  20,  10,  0,  0,  0], # débutant, connaît
-        [100,  98,  92,  75,  60,  25,  16,  0,  0,  0], # débutant, connaît
-        [100, 100,  95,  80,  65,  30,  22,  0,  0,  0], # débutant, connaît
-        [100, 100,  97,  85,  70,  35,  28,  0,  0,  0], # débutant, connaît
-        [100, 100, 100,  90,  75,  40,  34,  5,  0,  0], # 5 très avancé
-        [100, 100, 100,  92,  80,  45,  40, 10,  0,  0], # très avancé
-        [100, 100, 100,  95,  85,  50,  46, 20,  0,  0], # très avancé
-        [100, 100, 100, 100,  90,  55,  52, 30,  0,  0], # très avancé
-        [100, 100, 100, 100,  95,  60,  58, 40, 10,  5], # héros
-        [100, 100, 100, 100, 100,  65,  64, 45, 20, 10], # 10 héros
-        [100, 100, 100, 100, 100,  75,  70, 50, 30, 15], # héros
-        [100, 100, 100, 100, 100,  85,  76, 55, 40, 20], # 12 héros
-        [100, 100, 100, 100, 100,  95,  82, 60, 50, 30], # surhumain
-        [100, 100, 100, 100, 100, 100,  88, 65, 60, 40], # surhumain
-        [100, 100, 100, 100, 100, 100,  94, 75, 70, 45], #15 surhumain
-        [100, 100, 100, 100, 100, 100, 100, 85, 80, 50] #16 dieu
+* débutant, connaît
+* débutant, connaît
+* débutant, connaît
+* débutant, connaît
+* 5 très avancé
+* très avancé
+* très avancé
+* très avancé
+* héros
+* 10 héros
+* héros
+* 12 héros
+* surhumain
+* surhumain
+* 15 surhumain
+* 16 dieu
 
 ### Détailler ici un jour les règles du système : 
 
