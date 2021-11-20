@@ -16,9 +16,7 @@ Exemple :
     $ test = testDeCarac.TestDeCarac(trait.Constitution.NOM, 3, situation_)
     menu:
         "Texte d'action (facultatif). [test.affichage_]":
-
             jump resTest
-
     label resTest:
         $ reussi = test.TesterDifficulte(situation_)
         if reussi:
@@ -29,7 +27,8 @@ Exemple :
             "raté"
             # appliquer les effets d'échec
             jump testFini
-
     label testFini:
         "test fini"
 '
+
+### truc
