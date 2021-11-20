@@ -10,10 +10,9 @@ cf [échelle des tests](Tests-de-carac#Échelle-des-difficultés-de-test)]
 
 Exemple : 
 
-`"Texte avant le choix"
-
+`
+    "Texte avant le choix"
     $ test = testDeCarac.TestDeCarac(trait.Constitution.NOM, 3, situation_)
-
     menu:
         "Texte d'action (facultatif). [test.affichage_]":
             jump resTest
@@ -22,12 +21,13 @@ Exemple :
         $ reussi = test.TesterDifficulte(situation_)
         if reussi:
             "réussi"
-            `# appliquer les effets de réussite`
-            `jump testFini`
-        `else:`
-            `"raté"`
-            `# appliquer les effets d'échec`
-            `jump testFini`
+            # appliquer les effets de réussite
+            jump testFini
+        else:
+            "raté"
+            # appliquer les effets d'échec
+            jump testFini
 
-    `label testFini:`
-        `"test fini"`
+    label testFini:
+        "test fini"
+'
