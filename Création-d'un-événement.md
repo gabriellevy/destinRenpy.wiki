@@ -7,7 +7,9 @@ Lister ici pas à pas les actions à effectuer pour créer un événement
 ### Ajouter un test de carac
 
 `"Texte avant le choix"`
+
     `$ test = testDeCarac.TestDeCarac(trait.Constitution.NOM, [échelle du test cf [échelle des tests](Tests-de-carac#Échelle-des-difficultés-de-test)], situation_)`
+
     `menu:`
         `"Texte d'action (facultatif). [test.affichage_]":`
             `jump resTest`
