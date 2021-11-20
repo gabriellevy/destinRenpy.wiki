@@ -11,10 +11,12 @@ cf [échelle des tests](Tests-de-carac#Échelle-des-difficultés-de-test)]
 Exemple : 
 
 `
+
     "Texte avant le choix"
     $ test = testDeCarac.TestDeCarac(trait.Constitution.NOM, 3, situation_)
     menu:
         "Texte d'action (facultatif). [test.affichage_]":
+
             jump resTest
 
     label resTest:
