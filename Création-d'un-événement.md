@@ -8,17 +8,19 @@ Lister ici pas à pas les actions à effectuer pour créer un événement
 #### fonction python
 La fonction suivante peut être créée dans un fichier rpy quelconque et doit être appelée juste avant le lancement du jeu, par exemple depuis script.rpy.
 
-`init -5 python:`
-    `import random`
-    `from abs import declencheur`
-    `from abs import selecteur`
+`
+    init -5 python:
+        import random
+        from abs import declencheur
+        from abs import selecteur
 
-    `def AjouterEvt():`
-        `global selecteur_`
-        `# événement 1`
-        `evt1= declencheur.Declencheur(proba.Proba(0.03, True), "labelEvt1")`
-        `evt1.AjouterCondition(uneConditionDeEvt1)`
-        `selecteur_.ajouterDeclencheur(evt1)`
+        def AjouterEvt():
+            global selecteur_
+            # événement 1
+            evt1= declencheur.Declencheur(proba.Proba(0.03, True), "labelEvt1")
+            evt1.AjouterCondition(uneConditionDeEvt1)
+            selecteur_.ajouterDeclencheur(evt1)
+'
 
 #### partie renpy
 Ensuite dans le même fichier on peut écrire la partie purement renpy : 
