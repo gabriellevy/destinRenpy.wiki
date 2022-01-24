@@ -24,12 +24,12 @@ La fonction suivante peut être créée dans un fichier rpy quelconque et doit �
 
 Ensuite dans le même fichier on peut écrire la partie purement renpy : 
 
-`label labelEvt1:
-    scene bg cours_merovingienne`
-    `with dissolve`
-    `$ nomSenateur = gaulois_.CreerPrenom(True)`
-    `"Le sénateur gallo-romain [nomSenateur] vient à vous se plaindre humblement des pillages causés par vos guerriers et vous demande d'y mettre un terme."`
-    `jump fin_cycle`
+``label labelEvt1:`
+    `scene bg cours_merovingienne``
+    ``with dissolve``
+    ``$ nomSenateur = gaulois_.CreerPrenom(True)``
+    ``"Le sénateur gallo-romain [nomSenateur] vient à vous se plaindre humblement des pillages causés par vos guerriers et vous demande d'y mettre un terme."``
+    ``jump fin_cycle``
 
 
 ### Ajouter un test de carac
