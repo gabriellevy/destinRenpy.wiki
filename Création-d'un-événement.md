@@ -1,8 +1,3 @@
-Lister ici pas à pas les actions à effectuer pour créer un événement
-
-
-[Échelle des probas des événements](Échelle-des-probas)
-
 ### Structure de base
 
 #### fonction python
@@ -22,6 +17,8 @@ La fonction suivante peut être créée dans un fichier rpy quelconque et doit �
             evt1.AjouterCondition(uneConditionDeEvt1)
             selecteur_.ajouterDeclencheur(evt1)
 '
+
+Plus de détails sur les [Probabilités](Probabilités).
 
 #### partie renpy
 Ensuite dans le même fichier on peut écrire la partie purement renpy : 
