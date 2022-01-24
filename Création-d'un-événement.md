@@ -25,15 +25,13 @@ Ensuite dans le même fichier on peut écrire la partie purement renpy :
 
 `
 
-label gestionPillage:
-    scene bg cours_merovingienne
-    with dissolve
-    $ nomSenateur = gaulois_.CreerPrenom(True)
-    "Le sénateur gallo-romain [nomSenateur] vient à vous se plaindre humblement des pillages causés par vos guerriers et vous demande d'y mettre un terme."
-
-     jump fin_cycle
-
-`
+    label gestionPillage:
+        scene bg cours_merovingienne
+        with dissolve
+        $ nomSenateur = gaulois_.CreerPrenom(True)
+        "Le sénateur gallo-romain [nomSenateur] vient à vous se plaindre humblement des pillages causés par vos guerriers et vous demande d'y mettre un terme."
+         jump fin_cycle
+'
 
 
 ### Ajouter un test de carac
@@ -62,5 +60,3 @@ Exemple :
     label testFini:
         "test fini"
 '
-
-### truc
