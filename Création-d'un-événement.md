@@ -9,6 +9,7 @@ Lister ici pas à pas les actions à effectuer pour créer un événement
 La fonction suivante peut être créée dans un fichier rpy quelconque et doit être appelée juste avant le lancement du jeu, par exemple depuis script.rpy.
 
 `
+
     init -5 python:
         import random
         from abs import declencheur
@@ -27,7 +28,7 @@ Ensuite dans le même fichier on peut écrire la partie purement renpy :
 
 `
 
-    label gestionPillage:
+    label labelEvt1:
         scene bg cours_merovingienne
         with dissolve
         $ nomSenateur = gaulois_.CreerPrenom(True)
