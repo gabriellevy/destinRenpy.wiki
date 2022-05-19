@@ -13,3 +13,5 @@ Copier le dossier 'spe'
 - le reste est plus spécifique (cultures spécifiques, déclencheurs spécifiques...)
 
 Copier 'globalFunction.rpy'
+
+Dans 'screen.rpy' prendre pour modèle 'screen valeurs_traits():' si vous voulez créer une interface d'affichage de caracs
