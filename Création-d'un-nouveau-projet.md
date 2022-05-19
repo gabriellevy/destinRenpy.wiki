@@ -15,3 +15,6 @@ Copier le dossier 'spe'
 Copier 'globalFunction.rpy'
 
 Dans 'screen.rpy' prendre pour modèle 'screen valeurs_traits():' si vous voulez créer une interface d'affichage de caracs
+
+Copier et adapter 'script.rpy'
+
