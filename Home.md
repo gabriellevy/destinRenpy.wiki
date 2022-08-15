@@ -11,4 +11,4 @@
 
 ### wiki du contexte d'Extremis : 
 
-[Extremis](https://github.com/gabriellevy/TLMContreTLMCoutume/wiki)
+[Extremis](https://www.notion.so/wiki-extremis/Accueil-b6cb641cf6504619b4f966ea1490ebcb)
