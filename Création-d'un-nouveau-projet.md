@@ -14,7 +14,7 @@ Copier le dossier 'spe'
 
 Copier 'globalFunction.rpy'
 
- * Dans **'abs/interface.rpy'** prendre pour modèle 'screen valeurs_traits():' si vous voulez créer une interface d'affichage de caracs.
+ * Dans **'abs/interface.rpy'** prendre pour modèle 'screen valeurs_traits():' si vous voulez créer une interface d'affichage de caracs. L'utiliser en ajoutant **show screen valeurs_traits**
 
 Copier et adapter 'script.rpy'
 
