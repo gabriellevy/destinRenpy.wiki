@@ -18,3 +18,7 @@ Copier 'globalFunction.rpy'
 
 Copier et adapter 'script.rpy'
 
+### Images de base
+Changer : 
+ * gui/main_menu.png
+ * gui/game_menu.png
